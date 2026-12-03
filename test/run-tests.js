@@ -15,13 +15,13 @@ import { writeFileSync, unlinkSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import CTHMasterPredictorEngine, { CTHMultiTokenEngine, SCHEMA_VERSION } from '../cth-core.js';
-import { POLICY_GENERAL } from '../cth-policy-variants.js';
-import { buildUniversalCorpus } from '../cth-corpus.js';
-import { TimeSeriesAdapter, SnapshotAdapter, CSVAdapter, formatYear, eraDescriptor } from '../cth-data-adapters.js';
-import { estimateEVEIFromSeries, estimateEVEIFromIndicators } from '../cth-evei-estimator.js';
-import { PredictionRegistry } from '../cth-prediction-registry.js';
-import { baselines } from '../cth-validation.js';
+import CTHMasterPredictorEngine, { CTHMultiTokenEngine, SCHEMA_VERSION } from '../core/cth-core.js';
+import { POLICY_GENERAL } from '../core/cth-policy-variants.js';
+import { buildUniversalCorpus } from '../core/cth-corpus.js';
+import { TimeSeriesAdapter, SnapshotAdapter, CSVAdapter, formatYear, eraDescriptor } from '../core/cth-data-adapters.js';
+import { estimateEVEIFromSeries, estimateEVEIFromIndicators } from '../core/cth-evei-estimator.js';
+import { PredictionRegistry } from '../core/cth-prediction-registry.js';
+import { baselines } from '../core/cth-validation.js';
 
 const __dir = dirname(fileURLToPath(import.meta.url));
 const engine = new CTHMasterPredictorEngine();

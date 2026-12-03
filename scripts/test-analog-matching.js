@@ -8,10 +8,10 @@
  * 3. Endogenous enrichment of CTH predictions with real empirical temporal equivalence (ET).
  */
 
-import CTHAnalogMatcher from '../cth-analog-matcher.js';
-import CTHMasterPredictorEngine from '../cth-core.js';
-import { SnapshotAdapter } from '../cth-data-adapters.js';
-import { POLICY_GENERAL } from '../cth-policy-variants.js';
+import CTHAnalogMatcher from '../core/cth-analog-matcher.js';
+import CTHMasterPredictorEngine from '../core/cth-core.js';
+import { SnapshotAdapter } from '../core/cth-data-adapters.js';
+import { POLICY_GENERAL } from '../core/cth-policy-variants.js';
 
 const C = {
     reset: '\x1b[0m', bold: '\x1b[1m', dim: '\x1b[2m',

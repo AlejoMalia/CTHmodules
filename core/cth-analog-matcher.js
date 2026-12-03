@@ -15,7 +15,7 @@
  * 4. crossEraBenchmark(query, options): Compares how similar conditions unfolded across different epochs.
  */
 
-import { getEvents, getCharacters, EPOCH_KEYS } from './dataset/index.js';
+import { getEvents, getCharacters, EPOCH_KEYS } from '../dataset/index.js';
 
 const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, Number(v) || 0));
 const round = (v, d = 4) => Number(Number(v).toFixed(d));

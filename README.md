@@ -2,9 +2,11 @@
 
 ![BANNER](docs/banner.png)
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/) [![Academic Paper](https://img.shields.io/badge/Paper-Academia.edu-blue.svg)](https://www.academia.edu/143241159/The_Tetrasociohistorical_Context_A_Quantitative_Model_for_the_Analysis_of_Historical_Events) [![Field: Cliodynamics](https://img.shields.io/badge/Field-Cliodynamics-red.svg)](#) [![Node.js](https://img.shields.io/badge/Node.js-v18%2B-green.svg)](https://nodejs.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792670.svg)](https://doi.org/10.5281/zenodo.24792670) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/) [![Academic Paper](https://img.shields.io/badge/Paper-Academia.edu-blue.svg)](https://www.academia.edu/143241159/The_Tetrasociohistorical_Context_A_Quantitative_Model_for_the_Analysis_of_Historical_Events) [![Field: Cliodynamics](https://img.shields.io/badge/Field-Cliodynamics-red.svg)](#) [![Node.js](https://img.shields.io/badge/Node.js-v18%2B-green.svg)](https://nodejs.org/)
 
+- 🌐 CTHmodules **[Official web](https://alejomalia.github.io/CTHmodules/)**
 - 🔌 CTHmodules **[Official API](https://rapidapi.com/alejomalia/api/cthmodules/)**
+- 🔖 DOI **[10.5281/zenodo.24792670](https://doi.org/10.5281/zenodo.24792670)**
 - 📑 Paper **[The Tetrasociohistorical Context: A Quantitative Model for the Analysis of Historical Events](https://www.academia.edu/143241159/The_Tetrasociohistorical_Context_A_Quantitative_Model_for_the_Analysis_of_Historical_Events)**
 
 
@@ -22,7 +24,7 @@
 * **Empirical Probabilistic Event Estimation (EPE Engine):** `calculateEPE()` establishes the life-cycle phase of the current event (Antecedent, Prelude, During, Transition, Final) with empirical confidence distributions based on historical precedents sharing the same CTH and EVEI condition profile within a $\pm 2.5\%$ tolerance band.
 * **Bifurcated CMN vs RMD Projections:** Generates empirical branching forecasts: exact probability of Systemic Collapse ($P(CMN)$) vs Adaptive Transformation ($P(RMD)$), typical associated conditions ($\Delta CTH$ shifts and drawdowns), estimated realization timeframes (months to years), immediate triggers, and systemic resilience diagnostics.
 * **Property-Filtered Analog Matching:** "Apples to apples" relevance filtering ensures military crises are compared to military crises, financial shocks to financial shocks, and technological shifts to technological shifts, eliminating historiographical noise.
-* **High-Speed Historical Analog Matcher (`cth-analog-matcher.js`):** Vectorized in-memory distance search across 12,000 events in `< 3 ms`. Automatically enriches `macro_context.historical_analogs` in `CTHAIBridge` and `CTHMasterPredictorEngine` without manual computation or analyst guesswork.
+* **High-Speed Historical Analog Matcher (`core/cth-analog-matcher.js`):** Vectorized in-memory distance search across 12,000 events in `< 3 ms`. Automatically enriches `macro_context.historical_analogs` in `CTHAIBridge` and `CTHMasterPredictorEngine` without manual computation or analyst guesswork.
 * **Advanced Quantitative Indices:**
   * **Temporal Equivalence ($ET$):** Endogenous quantification of contextual divergence between present indicators and historical analogs: $ET = \text{Mean}(\|CTH_i - CTH_{actual}\|) \times 100$.
   * **Percentage of Black Swans ($PCN$):** Quantifies latent disruptive anomaly risk using the Disruptive Potential Index ($IPD = w_{ppi} \cdot PPI + w_{iec} \cdot \|IEC - 0.5\| + w_{vvc} \cdot VVC$).
@@ -67,15 +69,15 @@
 
 ## 🚀 Key System Features
 
-* **📡 Master Predictor (`cth-core.js`):** Central synthesis unit integrating six analytic engines into a single `ultraCTH` score (0–1). Outputs RMD/CMN verdict, certainty bracket, AlphaBreak status, Mule Clause flag, reflexivity penalty, and population modulation — all deterministically reproducible via SHA-256 hash.
-* **🔮 EPE Engine (`cth-epe-engine.js`):** Empirical Probabilistic Event Estimation engine computing life-cycle phase distributions, bifurcated CMN/RMD probabilities, typical condition shifts ($\Delta CTH$, drawdowns), and estimated realization timeframes.
-* **🔍 Historical Analog Matcher (`cth-analog-matcher.js`):** High-speed vector similarity engine querying 12,000 events and 12,000 characters in $<3\text{ ms}$, automatically enriching temporal equivalence ($ET$) and detecting temporal echoes.
+* **📡 Master Predictor (`core/cth-core.js`):** Central synthesis unit integrating six analytic engines into a single `ultraCTH` score (0–1). Outputs RMD/CMN verdict, certainty bracket, AlphaBreak status, Mule Clause flag, reflexivity penalty, and population modulation — all deterministically reproducible via SHA-256 hash.
+* **🔮 EPE Engine (`core/cth-epe-engine.js`):** Empirical Probabilistic Event Estimation engine computing life-cycle phase distributions, bifurcated CMN/RMD probabilities, typical condition shifts ($\Delta CTH$, drawdowns), and estimated realization timeframes.
+* **🔍 Historical Analog Matcher (`core/cth-analog-matcher.js`):** High-speed vector similarity engine querying 12,000 events and 12,000 characters in $<3\text{ ms}$, automatically enriching temporal equivalence ($ET$) and detecting temporal echoes.
 * **🎭 Token Dynamics Engine:** Models individual actors as causal agents. Computes a Token Impact Score (TIS) from eight actor fields and applies a role-weighted Token Impact Multiplier (TIM) to Foundation, Dynamics, and Chaos risks before synthesis. Disruptors, architects, catalysts, stabilizers, and wildcards each produce distinct causal signatures.
 * **🦋 Butterfly Field Engine:** High-density mapping of non-linear causal drift. Tracks initial condition sensitivity, divergence indices, and somatic resonance thresholds across the five temporal phases.
 * **🛡️ Chaos Resilience Engine:** Internal resilience suite computing entropy, ERI (Event Resilience Index), blind spots, polarization, PCN (Percentage of Black Swans), and fatigue. AlphaBreak and hedge thresholds are policy-configurable per domain.
 * **📜 Policy System:** All analytic assumptions live in versioned, distributable Policy objects — not in the kernel. Inter-policy comparison (`compare()`), sensitivity analysis, and automated optimization (`optimizePolicy()`) allow rigorous, reproducible calibration across analytical schools.
 * **🔗 Causal Inheritance (Phase D.20):** Events inherit systemic stress from parent events with configurable exponential decay (`half_life`). A child event registered with `causal_parent_id` automatically receives attenuated macro stress from its predecessor's `ultraCTH`.
-* **🤖 Bridge Layer (`cth-bridge.js`):** Multi-context manager and adapter layer. Accepts any structured input via the `IDataAdapter` interface, auto-enriches historical analogs from the dataset, manages causal chains, and exposes full prediction pipelines.
+* **🤖 Bridge Layer (`core/cth-bridge.js`):** Multi-context manager and adapter layer. Accepts any structured input via the `IDataAdapter` interface, auto-enriches historical analogs from the dataset, manages causal chains, and exposes full prediction pipelines.
 * **📉 Deterministic Chaos:** All simulation (Monte Carlo loops, deep zoom, butterfly perturbations) uses trigonometric deterministic noise tied to event parameters — zero `Math.random()`. Every prediction is fully reproducible and SHA-256 verifiable.
 
 ## Evaluation v4.2 / Latest State
@@ -119,6 +121,21 @@ in-sample on 6 events; the v4.1 numbers above are what honest validation
 looks like — a larger error on a 5× harder, 5,100-year test, measured
 out-of-sample. The pre-registered ledger starts empty by design: a track
 record is earned, not declared.
+
+---
+
+## 📁 Repository Structure
+
+```text
+CTHmodules/
+├── core/          # The CTH mechanism: core engines, bridge, EPE, analog matcher, policies, validation
+├── cth-python/    # Python port of the kernel (JS↔Python parity)
+├── dataset/       # 12,000 events + 12,000 characters across 6 epochs (CSV / JSON)
+├── scripts/       # Validation, dataset generation and demos (EPE, analogs, historical demo)
+├── test/          # Automated test suite and parity fixture
+├── docs/          # Images used by this README
+└── web/           # Official website (deployed to GitHub Pages)
+```
 
 ---
 
@@ -223,6 +240,14 @@ The CTH Framework is currently seeking collaboration with elite research institu
 🌐 Website **[cthmodules.cc](https://www.cthmodules.cc)**
 📑 Paper **[The Tetrasociohistorical Context: A Quantitative Model for the Analysis of Historical Events](https://www.academia.edu/143241159/The_Tetrasociohistorical_Context_A_Quantitative_Model_for_the_Analysis_of_Historical_Events)**
 👁 Visión "_You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future._" - Steve Jobs
+
+---
+
+### Citation
+
+If you use the CTH Framework in your research, please cite it using the metadata in [`CITATION.cff`](./CITATION.cff) (GitHub shows a **"Cite this repository"** button) or:
+
+> Malia, A. (2026). *CTHmodules: The CTH Framework* (Version 4.2.0) [Computer software]. https://doi.org/10.5281/zenodo.24792670
 
 ---
 

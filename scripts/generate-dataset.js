@@ -22,9 +22,9 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { CTHMasterPredictorEngine, CTHTokenDynamicsEngine } from '../cth-core.js';
-import { SnapshotAdapter } from '../cth-data-adapters.js';
-import { POLICY_GENERAL } from '../cth-policy-variants.js';
+import { CTHMasterPredictorEngine, CTHTokenDynamicsEngine } from '../core/cth-core.js';
+import { SnapshotAdapter } from '../core/cth-data-adapters.js';
+import { POLICY_GENERAL } from '../core/cth-policy-variants.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);

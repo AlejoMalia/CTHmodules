@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "CTHmodules: The CTH Framework"
+abstract: >-
+  The CTH Framework is a deterministic computational system to quantify,
+  simulate and project the stability and transitions of large-scale
+  socio-historical systems, based on the Tetrasociohistorical Context (CTH).
+type: software
+authors:
+  - family-names: Malia
+    given-names: Alejo
+version: 4.2.0
+date-released: 2026-12-03
+doi: 10.5281/zenodo.24792670
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24792670
+    description: Zenodo archive of the software
+repository-code: "https://github.com/AlejoMalia/CTHmodules"
+url: "https://alejomalia.github.io/CTHmodules/"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - psychohistory
+  - cliodynamics
+  - historical analysis
+  - prediction engine
+  - chaos theory
+references:
+  - type: article
+    title: "The Tetrasociohistorical Context: A Quantitative Model for the Analysis of Historical Events"
+    authors:
+      - family-names: Malia
+        given-names: Alejo
+    url: "https://www.academia.edu/143241159/The_Tetrasociohistorical_Context_A_Quantitative_Model_for_the_Analysis_of_Historical_Events"

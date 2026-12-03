@@ -10,7 +10,7 @@
  *    Temporal Echo with rotation margins, and Temporal Spectrum trajectory fan.
  */
 
-import { CTHEPEEngine } from '../cth-epe-engine.js';
+import { CTHEPEEngine } from '../core/cth-epe-engine.js';
 
 const C = {
     reset: '\x1b[0m', bold: '\x1b[1m', dim: '\x1b[2m',

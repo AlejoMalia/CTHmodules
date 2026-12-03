@@ -2,7 +2,7 @@
   "name": "cthmodules",
   "version": "4.2.0",
   "description": "Causal-Temporal Historiometry kernel. Universal, policy-injected, deterministic analytical engine for historical event prediction.",
-  "main": "cth-bridge.js",
+  "main": "core/cth-bridge.js",
   "type": "module",
   "author": "Alejo Malia",
   "license": "CC BY-NC-SA 4.0",
@@ -21,8 +21,9 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node cth-bridge.js",
-    "core": "node cth-core.js",
+    "start": "node core/cth-bridge.js",
+    "core": "node core/cth-core.js",
+    "demo": "node scripts/historical-demo.js",
     "test": "node test/run-tests.js",
     "parity": "node test/run-tests.js && python3 cth-python/parity_check.py",
     "validate": "node scripts/run-validation.js",

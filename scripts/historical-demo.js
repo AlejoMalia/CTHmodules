@@ -1,15 +1,15 @@
 /**
  * historical-demo.js
- * Ejecutar: node historical-demo.js
+ * Ejecutar: node scripts/historical-demo.js
  *
  * Cuatro eventos históricos reales procesados con CTH v4.1.
  * Muestra: predicciones individuales, cadena causal con decaimiento,
  * cláusula Mule, y comparación inter-policy.
  */
 
-import { CTHAIBridge, PassthroughAdapter } from './cth-bridge.js';
-import POLICY from './cth-policy-schema.js';
-import { POLICY_GENERAL, POLICY_GEOPOLITICAL, POLICY_ECONOMIC, POLICY_TECHNOLOGICAL, POLICY_REVOLUTIONARY } from './cth-policy-variants.js';
+import { CTHAIBridge, PassthroughAdapter } from '../core/cth-bridge.js';
+import POLICY from '../core/cth-policy-schema.js';
+import { POLICY_GENERAL, POLICY_GEOPOLITICAL, POLICY_ECONOMIC, POLICY_TECHNOLOGICAL, POLICY_REVOLUTIONARY } from '../core/cth-policy-variants.js';
 
 // ─── Helpers de display ───────────────────────────────────────────────────────
 

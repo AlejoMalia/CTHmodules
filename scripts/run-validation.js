@@ -8,9 +8,9 @@
  */
 
 import { writeFileSync } from 'node:fs';
-import { buildUniversalCorpus, CORPUS_SIZE } from '../cth-corpus.js';
-import { fullReport } from '../cth-validation.js';
-import { POLICY_GENERAL } from '../cth-policy-variants.js';
+import { buildUniversalCorpus, CORPUS_SIZE } from '../core/cth-corpus.js';
+import { fullReport } from '../core/cth-validation.js';
+import { POLICY_GENERAL } from '../core/cth-policy-variants.js';
 
 console.log(`CTH v4.1 validation — universal corpus (${CORPUS_SIZE} events, ~5,100 years)\n`);
 const corpus = buildUniversalCorpus();
